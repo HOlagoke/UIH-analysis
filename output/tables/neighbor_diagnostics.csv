@@ -1,0 +1,7 @@
+metric,value
+n_tracts,598
+n_connected_components,1
+n_tracts_with_zero_neighbors,0
+mean_neighbors,6.103678929765886
+min_neighbors,1
+max_neighbors,21

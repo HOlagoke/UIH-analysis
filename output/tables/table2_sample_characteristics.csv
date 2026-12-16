@@ -1,0 +1,15 @@
+variable,overall_mean,overall_sd,nassau_mean,nassau_sd,suffolk_mean,suffolk_sd
+Number of census tracts,598,NA,276,NA,322,NA
+Cancer prevalence (%),7.48,1.47,7.71,1.31,7.27,1.56
+Depression prevalence (%),16.24,1.18,16.27,1.28,16.23,1.09
+Frequent mental distress prevalence (%),12.18,1.78,11.73,1.77,12.56,1.70
+NO2 (ppb),9.64,2.70,11.42,1.93,8.11,2.30
+PM2.5 (ug/m3),7.02,0.66,7.43,0.45,6.67,0.61
+O3 (ppb),44.12,1.20,43.91,0.22,44.29,1.61
+Deprivation index (standardized),0.00,1.94,-0.56,1.95,0.48,1.80
+% Age 65+,17.36,6.09,17.60,4.56,17.15,7.14
+Smoking prevalence (%),13.70,2.82,12.65,2.62,14.61,2.67
+% Non-Hispanic Black,8.28,13.78,10.20,16.60,6.62,10.54
+% Hispanic,16.91,15.00,16.35,13.94,17.39,15.86
+% Uninsured,4.33,3.75,4.26,4.03,4.38,3.51
+"Population density (people/km²), median (Q1–Q3)","1,784 (930–2,871)",NA,"2,822 (1,984–3,673)",NA,"1,161 (639–1,811)",NA

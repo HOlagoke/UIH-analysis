@@ -1,0 +1,60 @@
+R version 4.6.1 (2026-06-24)
+Platform: aarch64-apple-darwin23
+Running under: macOS Sonoma 14.6.1
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices datasets  utils     methods   base     
+
+other attached packages:
+ [1] kableExtra_1.4.1  knitr_1.51        epitools_0.5-10.1 janitor_2.2.1     patchwork_1.3.2  
+ [6] pwr_1.3-0         rms_8.1-1         Hmisc_5.2-6       car_3.1-5         carData_3.0-6    
+[11] betareg_3.2-6     tidycensus_1.8.1  lubridate_1.9.5   forcats_1.0.1     stringr_1.6.0    
+[16] purrr_1.2.2       readr_2.2.0       tidyr_1.3.2       tibble_3.3.1      ggplot2_4.0.3    
+[21] tidyverse_2.0.0   here_1.0.2        tigris_2.2.1      spdep_1.4-2       spData_2.3.5     
+[26] sf_1.1-2          brms_2.23.0       Rcpp_1.1.1-1.1    dplyr_1.2.1      
+
+loaded via a namespace (and not attached):
+  [1] splines_4.6.1        polspline_1.1.25     polyclip_1.10-7      rpart_4.1.27        
+  [5] lifecycle_1.0.5      rprojroot_2.1.1      StanHeaders_2.39.1   processx_3.9.0      
+  [9] lattice_0.22-9       vroom_1.7.1          MASS_7.3-65          backports_1.5.1     
+ [13] magrittr_2.0.5       rmarkdown_2.31       otel_0.2.0           flexmix_2.3-20      
+ [17] sp_2.2-1             pkgbuild_1.4.8       DBI_1.3.0            RColorBrewer_1.1-3  
+ [21] multcomp_1.4-30      abind_1.4-8          rvest_1.0.5          ggraph_2.2.2        
+ [25] nnet_7.3-20          TH.data_1.1-5        tensorA_0.36.2.1     tweenr_2.0.3        
+ [29] rappdirs_0.3.4       sandwich_3.1-1       ggrepel_0.9.8        inline_0.3.21       
+ [33] units_1.0-1          MatrixModels_0.5-4   bridgesampling_1.2-1 svglite_2.2.2       
+ [37] codetools_0.2-20     xml2_1.6.0           ggforce_0.5.0        tidyselect_1.2.1    
+ [41] bayesplot_1.16.0     farver_2.1.2         viridis_0.6.5        matrixStats_1.5.0   
+ [45] stats4_4.6.1         base64enc_0.1-6      jsonlite_2.0.0       e1071_1.7-17        
+ [49] tidygraph_1.3.1      Formula_1.2-5        survival_3.8-6       systemfonts_1.3.2   
+ [53] tools_4.6.1          ragg_1.5.2           glue_1.8.1           gridExtra_2.3.1     
+ [57] xfun_0.59            distributional_0.9.0 loo_2.10.1           withr_3.0.3         
+ [61] fastmap_1.2.0        boot_1.3-32          ggdag_0.2.13         SparseM_1.84-2      
+ [65] callr_3.8.0          digest_0.6.39        timechange_0.4.0     R6_2.6.1            
+ [69] textshaping_1.0.5    colorspace_2.1-2     wk_0.9.5             utf8_1.2.6          
+ [73] generics_0.1.4       renv_1.2.4           data.table_1.18.4    class_7.3-23        
+ [77] graphlayouts_1.2.5   httr_1.4.8           htmlwidgets_1.6.4    pkgconfig_2.0.3     
+ [81] gtable_0.3.6         modeltools_0.2-24    lmtest_0.9-40        S7_0.2.2            
+ [85] htmltools_0.5.9      scales_1.4.0         posterior_1.7.0      snakecase_0.11.1    
+ [89] rstudioapi_0.19.0    tzdb_0.5.0           reshape2_1.4.5       uuid_1.2-2          
+ [93] coda_0.19-4.1        checkmate_2.3.4      nlme_3.1-169         curl_7.1.0          
+ [97] proxy_0.4-29         cachem_1.1.0         zoo_1.8-15           KernSmooth_2.23-26  
+[101] parallel_4.6.1       foreign_0.8-91       s2_1.1.11            pillar_1.11.1       
+[105] grid_4.6.1           vctrs_0.7.3          cluster_2.1.8.2      htmlTable_2.5.0     
+[109] evaluate_1.0.5       mvtnorm_1.4-1        cli_3.6.6            compiler_4.6.1      
+[113] rlang_1.2.0          crayon_1.5.3         rstantools_2.7.1     labeling_0.4.3      
+[117] classInt_0.4-11      plyr_1.8.9           stringi_1.8.7        rstan_2.32.7        
+[121] viridisLite_0.4.3    deldir_2.0-4         QuickJSR_1.11.0      Brobdingnag_1.3-1   
+[125] V8_8.2.0             quantreg_6.1         Matrix_1.7-5         hms_1.1.4           
+[129] bit64_4.8.2          igraph_2.3.3         memoise_2.0.1        RcppParallel_6.2.1  
+[133] bit_4.6.0           

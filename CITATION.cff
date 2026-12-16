@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Ambient air pollution, cancer, and mental health in Long Island census tracts: How spatial modeling and model-based outcomes shape the associations"
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/HOlagoke/UIH-analysis"
+authors:
+  - given-names: "Habib"
+    family-names: "Olagoke"
+    affiliation: "Weill Cornell Medicine"
+    orcid: "https://orcid.org/0009-0006-7938-7843"
+  - given-names: "Youshi"
+    family-names: "Cheng"
+    affiliation: "Weill Cornell Medicine"
+    orcid: "https://orcid.org/0009-0004-2889-0874"
+  - given-names: "Ifediora Martins"
+    family-names: "Ezenwa"
+    affiliation: "New York Professional Training, Research & Tourism Development Inc."
+  - given-names: "Yunyu"
+    family-names: "Xiao"
+    affiliation: "Weill Cornell Medicine"
+    orcid: "https://orcid.org/0000-0002-0479-1781"
+  - given-names: "Amarachukwu Felix"
+    family-names: "Ebubeogu"
+    affiliation: "New York Professional Training, Research & Tourism Development Inc."
+    orcid: "https://orcid.org/0000-0001-8389-4860"

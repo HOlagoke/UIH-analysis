@@ -1,0 +1,50 @@
+# R session files
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+*.RData
+*.rda
+.Rproj.user/
+
+# Secrets
+.Renviron
+.env
+
+# renv library (the lockfile is tracked)
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+renv/sandbox/
+
+# Raw and working data (the shared analytic data are in data/analytic/)
+data/raw/
+data/clean/
+
+# NYSPACED and CDC WONDER files, and everything the descriptive layer writes
+Descriptive_data_raw/
+Descriptive_data_clean/
+*nyspaced*.csv
+*nypsaced*.csv
+desc_*.csv
+docs/desc_*.md
+output/figures/*incidence*
+output/figures/*mortality*
+output/figures/mi_ratio*
+output/figures/desc_*
+output/tables/archive/
+
+# Models and regenerated documents
+output/models/
+output/manuscript/
+*.rds
+*.docx
+
+# Logs and system files
+logs/
+*.log
+.DS_Store
+Thumbs.db
