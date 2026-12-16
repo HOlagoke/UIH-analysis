@@ -1,6 +1,6 @@
 # Ambient air pollution, cancer, and mental health in Long Island census tracts
 
-Code and data for "Ambient air pollution, cancer, and mental health in Long Island census tracts: How spatial modeling and model-based outcomes shape the associations".
+Code and data for "Ambient air pollution, cancer, and mental health in Long Island census tracts: how spatial modeling and model-based outcomes shape the associations".
 
 **Authors:** Habib Olagoke, Youshi Cheng, Ifediora Martins Ezenwa, Yunyu Xiao, Amarachukwu Felix Ebubeogu
 
