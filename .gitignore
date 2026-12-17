@@ -48,3 +48,7 @@ logs/
 *.log
 .DS_Store
 Thumbs.db
+
+# Approved county-level aggregates (see data/derived/README.md)
+!data/derived/
+!data/derived/*.csv

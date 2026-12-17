@@ -9,7 +9,7 @@ This is an ecological, cross-sectional study of 598 census tracts in Nassau and 
 - **Analytic layer (tracts).** Associations of 2015–2019 mean PM₂.₅ and NO₂ with the prevalence of cancer, depression and frequent mental distress, estimated with Bayesian beta regression and a BYM2 spatial term and compared with non-spatial models. The outcomes are CDC PLACES estimates, which are themselves model-based; several analyses examine what that means for the results.
 - **Descriptive layer (counties).** Cancer incidence, mortality and mortality-to-incidence ratio trends, 1999–2022.
 
-The data and results for the analytic layer are included. **The descriptive layer cannot be run from this repository alone:** it needs NYSPACED cancer registry data, which you must obtain yourself (see [Data access](#data-access)). Its code is included; its data, tables and figures are not.
+The data and results for the analytic layer are included. For the descriptive layer, the code and the county-level results are included (in `data/derived/`), but the raw data are not. **The descriptive layer cannot be rerun from this repository alone:** it needs NYSPACED cancer registry data, which you must obtain yourself (see [Data access](#data-access)).
 
 ## Contents
 
@@ -19,6 +19,7 @@ The data and results for the analytic layer are included. **The descriptive laye
 | `run_all.R` | Runs the main analytic pipeline in order |
 | `data/analytic/` | Cleaned tract-level data from PLACES, ACS and CACES |
 | `data/external/` | Long-term CACES, housing age, urban population, road proximity and the queen-contiguity matrix ([details](data/external/README.md)) |
+| `data/derived/` | Descriptive-layer county results: incidence and mortality rates, mortality-to-incidence ratios and trend estimates; CC BY 4.0 ([details](data/derived/README.md)) |
 | `output/tables/` | Analytic-layer results |
 | `docs/` | Analysis plans, amendment log and data conventions ([details](docs/README.md)) |
 
@@ -31,10 +32,10 @@ The data and results for the analytic layer are included. **The descriptive laye
 | Table 1. Tract exclusions | `04_merge_and_deprivation.R` | `table1_tract_flow.csv` |
 | Table 2. Tract characteristics | `05_descriptives.R` | `table2_sample_characteristics.csv` |
 | Table 3. Primary results | `06b_models_spatial.R`, `06d_results_primary.R` | `primary_results.csv` |
-| Figure 1. Cancer incidence trends | `descriptive/07_integrate_bladder_mi.R` | Requires NYSPACED, see [Data access](#data-access) |
-| Figure 2. Cancer mortality trends | `descriptive/07_integrate_bladder_mi.R` | Requires NYSPACED (population denominators) and CDC WONDER, see [Data access](#data-access) |
-| Figure 3. Mortality-to-incidence ratios | `descriptive/07_integrate_bladder_mi.R` | Requires NYSPACED and CDC WONDER, see [Data access](#data-access) |
-| Trend estimates (APC, AAPC) | `descriptive/08_weighted_joinpoint.R`, `09_finalize_joinpoint.R` | Requires NYSPACED and CDC WONDER, see [Data access](#data-access) |
+| Figure 1. Cancer incidence trends | `descriptive/07_integrate_bladder_mi.R` | `data/derived/desc_rates_ci.csv` |
+| Figure 2. Cancer mortality trends | `descriptive/07_integrate_bladder_mi.R` | `data/derived/desc_rates_ci.csv`, except bladder cancer (not included, see [Data access](#data-access)) |
+| Figure 3. Mortality-to-incidence ratios | `descriptive/07_integrate_bladder_mi.R` | `data/derived/desc_mi_ratio_updated.csv`, except bladder cancer (not included, see [Data access](#data-access)) |
+| Trend estimates (APC, AAPC) | `descriptive/08_weighted_joinpoint.R`, `09_finalize_joinpoint.R` | `data/derived/desc_joinpoint.csv` |
 | Figure 4. Spatial and non-spatial estimates | `11_v2_tables_figures.R` | Drawn from `primary_results.csv`; written to `output/manuscript/figure4_forest.*` |
 | S1 Table. Sensitivity analyses | `06f`, `06h`, `06i`, `06l` | `sens_estimates.csv`, `exploratory_places_estimates.csv`, `sens_2019_estimates.csv`, `sens_b5_b8_estimates.csv` |
 | S2 Table. Surveillance check | `06f_sensitivity.R` | `sens_estimates.csv` |
@@ -51,7 +52,7 @@ The data and results for the analytic layer are included. **The descriptive laye
 | S-R6 Table. Simulated power | `13d_power_spatial.R` | `power_spatial_sim.csv` |
 | S-R7 Table. BYM2 parameters | `12_bym2_parameters.R` | `bym2_parameters_primary.csv` |
 | S1, S2 Figs. Causal diagrams | `05b_dags.R`, `11_v2_tables_figures.R` | Written to `output/manuscript/` |
-| S3, S4 Figs. Bladder cancer rates | `descriptive/07_integrate_bladder_mi.R` | Requires NYSPACED and CDC WONDER, see [Data access](#data-access) |
+| S3, S4 Figs. Bladder cancer rates | `descriptive/07_integrate_bladder_mi.R` | Incidence: `data/derived/desc_bladder_3yr_rates_ci.csv`. Mortality: not included, see [Data access](#data-access) |
 | S1 File. Data dictionary | `11_v2_tables_figures.R` | Written to `output/manuscript/` |
 
 Scripts `06_models_beta.R` to `10_latex_tables.R` (the numbers 06, 07, 08, 09 and 10 without a letter) belong to an earlier, non-spatial version of the analysis. Their results are not used in the manuscript and are not included, apart from two small diagnostics from `07`.
@@ -76,7 +77,7 @@ Raw downloads go in `data/raw/`, which is not tracked. You need them only to reb
 - *Annual, six files:* group by county, year and five-year age group for all cancers (C00–C97), lung (C34) and bladder (C67). Name them `CDC_{all_cancer,lung_cancer,bladder_cancer}_mortality_{1999_2020,2018_2024}.csv`.
 - *Bladder, three-year periods, 16 files:* for each of the eight periods from 1999–2001 to 2020–2022, group by county and age group, not by year. Run one query for ages 65–84 (five-year groups) and one for 85+ (ten-year groups). Name them `CDC_bladder_{start}_{end}_65_84.csv` and `CDC_bladder_{start}_{end}_85plus.csv`. Use the 2018–2024 database for 2020–2022 and the 1999–2020 database for the rest.
 
-NYSPACED data, results derived from them, and the CDC WONDER exports are not included here. Follow each provider's terms, including those on small counts, before sharing anything the descriptive scripts produce. `.gitignore` excludes those files.
+The raw NYSPACED exports and the CDC WONDER bladder cancer files are not redistributed here. Neither is anything derived from bladder cancer mortality, because three-year death counts or rates could be used to back-calculate years that CDC WONDER suppresses. The county-level results in `data/derived/` are published with the New York State Cancer Registry's approval; every incidence figure there is based on at least 822 cases. Follow each provider's terms, including those on small counts, before sharing anything else the descriptive scripts produce. `.gitignore` excludes those files.
 
 ## Running the code
 
@@ -138,4 +139,4 @@ Trends are fitted with weighted piecewise log-linear regression in R, with chang
 
 ## License and citation
 
-The code is under the [MIT License](LICENSE). Data from PLACES, ACS, CACES and TIGER/Line remain subject to the terms of their providers. To cite this repository, see [CITATION.cff](CITATION.cff).
+The code is under the [MIT License](LICENSE). The county-level results in `data/derived/` are under [CC BY 4.0](data/derived/LICENSE); cite the New York State Cancer Registry as described in [their README](data/derived/README.md#sources). Raw NYSPACED data and the CDC WONDER bladder cancer files are not redistributed. Data from PLACES, ACS, CACES and TIGER/Line remain subject to the terms of their providers. To cite this repository, see [CITATION.cff](CITATION.cff) or DOI [10.5281/zenodo.25302491](https://doi.org/10.5281/zenodo.25302491).
